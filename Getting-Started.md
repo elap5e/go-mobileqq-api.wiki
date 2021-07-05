@@ -4,7 +4,7 @@ Waiting for `v0.1.0-pre`, or you can build it from source.
 
 ```bash
 # build from source
-go get -u github.com/elap5e/go-mobileqq-api/cmd/go-mobileqq-echo
+go get github.com/elap5e/go-mobileqq-api/cmd/go-mobileqq-echo
 
 # generate config.yaml template
 go-mobileqq-echo
