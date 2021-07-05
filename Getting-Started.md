@@ -4,16 +4,16 @@ Waiting for `v0.1.0-pre`, or you can build it from source.
 
 ```bash
 # build from source
-go get -u github.com/elap5e/go-mobileqq-api/cmd/go-mobileqq-api
+go get -u github.com/elap5e/go-mobileqq-api/cmd/go-mobileqq-echo
 
 # generate config.yaml template
-go-mobileqq-api
+go-mobileqq-echo
 
 # add your account into config.yaml
-vi ~/.mqqapi-dev/config.yaml
+vi ~/.goqq-dev/config.yaml
 
 # enjoy it!
-go-mobileqq-api
+go-mobileqq-echo
 ```
 
 > **NOTE:** Unstable version, you may lose everything if you ***DO NOT KNOW*** what you did!
