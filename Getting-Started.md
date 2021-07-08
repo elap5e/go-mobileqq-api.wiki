@@ -17,7 +17,3 @@ go-mobileqq-echo
 ```
 
 > **NOTE:** Unstable version, you may lose everything if you **_DO NOT KNOW_** what you did!
-
-## License
-
-This project is licensed under the GNU Affero General Public License version 3.0.
