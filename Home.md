@@ -7,6 +7,17 @@ We will try our best to be compatible with [Telegram Bot API](https://core.teleg
 
 Please refer to [MobileQQ Bot API wiki](https://github.com/elap5e/go-mobileqq-api/wiki/MobileQQ-Bot-API) for details.
 
+## MobileQQ Client API
+
+You can build your own bots by adding MobileQQ Client API into your project.
+
+```shell
+go get -u github.com/elap5e/go-mobileqq-api
+```
+
+The documents for MobileQQ Client API are vailable on [pkg.go.dev](https://pkg.go.dev/github.com/elap5e/go-mobileqq-api).
+You can also refer to [MobileQQ Client API wiki](https://github.com/elap5e/go-mobileqq-api/wiki/MobileQQ-Client-API) for details.
+
 ## Features
 
 ### Account
