@@ -1,4 +1,4 @@
-Welcome to the go-mobileqq-api wiki! [[简体中文](https://github.com/elap5e/go-mobileqq-api/wiki/Home.zh_Hans)]
+Welcome to the go-mobileqq-api wiki! [[简体中文](https://github.com/elap5e/go-mobileqq-api/wiki/Home.zh‐Hans)]
 
 ## MobileQQ Bot API
 
