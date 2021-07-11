@@ -1,5 +1,12 @@
 Welcome to the go-mobileqq-api wiki!
 
+## MobileQQ Bot API
+
+The Bot API is an HTTP-based interface created for developers keen on building bots for MobileQQ unofficial client. 
+We will try our best to be compatible with [Telegram Bot API](https://core.telegram.org/bots/api), which is well-designed for developers.
+
+Please refer to [MobileQQ Bot API wiki](https://github.com/elap5e/go-mobileqq-api/wiki/MobileQQ-Bot-API) for details.
+
 ## Features
 
 ### Account
@@ -59,4 +66,4 @@ Welcome to the go-mobileqq-api wiki!
 2. Multi-users login (Release `v0.1.0-alpha`)
 3. Use local database (Release `v0.1.0`)
 4. Support more protocols (Release `v0.1.0`)
-5. `Telegram Bot API`
+5. `Telegram Bot API` (working on it)
