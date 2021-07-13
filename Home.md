@@ -41,6 +41,7 @@ You can also refer to [MobileQQ Client API wiki](https://github.com/elap5e/go-mo
 4. Handle online push message
 5. Handle push notify
 6. Handle push readed (not fully implement)
+7. Upload image/photo
 
 ## Packages
 
@@ -62,6 +63,7 @@ You can also refer to [MobileQQ Client API wiki](https://github.com/elap5e/go-mo
 2. Heartbeat alive
 3. Server notify
 4. TCP dialing test
+5. Upload highway
 
 ### Others
 
