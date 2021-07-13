@@ -32,6 +32,7 @@ Client API 文档可在 [pkg.go.dev](https://pkg.go.dev/github.com/elap5e/go-mob
 4. 密码以及无密码登陆
 5. 自动处理认证请求
 6. 自动处理设备注册
+7. 上传图像/照片（支持 HTTP 代理）
 
 ### 消息
 
@@ -62,6 +63,7 @@ Client API 文档可在 [pkg.go.dev](https://pkg.go.dev/github.com/elap5e/go-mob
 2. 心跳包
 3. 推送消息
 4. TCP 连接测试
+5. 上传 Highway
 
 ### 其他
 

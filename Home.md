@@ -2,7 +2,7 @@ Welcome to the go-mobileqq-api wiki! [[简体中文](https://github.com/elap5e/g
 
 ## MobileQQ Bot API
 
-The Bot API is an HTTP-based interface created for developers keen on building bots for MobileQQ unofficial client. 
+The Bot API is an HTTP-based interface created for developers keen on building bots for MobileQQ unofficial client.
 We will try our best to be compatible with [Telegram Bot API](https://core.telegram.org/bots/api), which is well-designed for developers.
 
 Please refer to [MobileQQ Bot API wiki](https://github.com/elap5e/go-mobileqq-api/wiki/MobileQQ-Bot-API) for details.
@@ -41,7 +41,7 @@ You can also refer to [MobileQQ Client API wiki](https://github.com/elap5e/go-mo
 4. Handle online push message
 5. Handle push notify
 6. Handle push readed (not fully implement)
-7. Upload image/photo
+7. Upload image/photo (with HTTP proxy)
 
 ## Packages
 
